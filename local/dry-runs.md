@@ -149,3 +149,11 @@ copy of `sample-data/`. Exercise 9c (write-back) cannot be run without HubSpot e
 2. Exercise 9c (note, task, stage move) tested on a real deal by someone with HubSpot edit rights.
 3. Exercise 4 re-run with plugin 1.3.0: the fix now rebuilds the deck on the template.
 4. Exercise 2 with the `.potx` uploaded to the design system (added to the file list, not run).
+
+# Follow-up runs, 2026-12-02
+
+| Exercise | Result | Notes |
+|---|---|---|
+| 4 · deck review on plugin 1.3.0 | passes: review table names the Office theme, every planted error (claims, colours, fonts, logo, structure, tone); the fix rebuilds the 6 slides on the Quanti Theme layouts (Intro, Title and Content, Jenom nadpis, Outro), Montserrat only, cut-corner cards on slide 3, chevrons on slide 4, `[DOPLNIT]` for ISO, SLA, deadline, next step and contact; `validate.py --original` passes. 49 turns, US$ 5.00, 4.5 min | Quick Look render hides the preset shapes (cards, chevrons), so the new `ex4-03-after.png` shows slides 3–4 nearly empty; the file has them (`slide_text.py` lists the three cards and five steps). Open the PPTX in PowerPoint for the real look. |
+| NEN re-check | deadline extended again to **14. 12. 2026 10:00** (change 27. 11. 09:29 + Vysvětlení ZD 4, 27. 11. 09:54, file `261027_Vysvětlení ZD 4_signed.pdf`, NEN file id 4837069072). Procedure state "Neukončen", no award. | Not yet in sample-data/tender; the key and guide 05 carry a dated note. Download it, add to the folder and refresh the key once approved. |
+| Intro deck | presenter name, role, e-mail and phone on slides 1 and 48 replaced by placeholders (repo is public) | original on Josef's Mac untouched |
