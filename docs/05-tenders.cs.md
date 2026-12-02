@@ -14,13 +14,13 @@
    ```
 
 3. Asi 5–7 minut. Otevřete `Matice_TSB.xlsx` v Excelu a přečtěte shrnutí v chatu. Kontrola
-   podle seznamu ve [cvičeních](exercises.cs.md): lhůta **27. 11. 2026 10:00** a jak se
-   posouvala, **3** reference ≥ 4 mil. Kč, aktualizovaná smlouva z 19. 10., papírové podání,
+   podle seznamu ve [cvičeních](exercises.cs.md): lhůta **14. 12. 2026 10:00** a její tři
+   posuny, **3** reference ≥ 4 mil. Kč, aktualizovaná smlouva z 19. 10., papírové podání,
    ISO 9001 + 27001, hodnocení 70/30, CWV jako akceptační podmínka, zdroj u každého řádku.
 
    ![Matice](screenshots/ex6-01-matrix.png)
 
-4. Porovnejte se `solutions/tender-answer-key.md` (68 řádků): co Claude vynechal, co přidal,
+4. Porovnejte se `solutions/tender-answer-key.md` (71 řádků): co Claude vynechal, co přidal,
    ačkoli to v dokumentech není?
 
 ## Cvičení 7 · Kontrola rozpracované nabídky (20 min, domácí úkol, když nezbude čas)
@@ -41,16 +41,17 @@
 
 ## Pozadí
 
-> **Aktualizace 2. 12. 2026:** NEN ukazuje další prodloužení na **14. 12. 2026 10:00** (změna
-> a *Vysvětlení ZD 4*, obojí zveřejněno 27. 11. 2026). Složka workshopu má dokumenty do 20. 11.,
-> matice z ní tedy správně říká 27. 11.; v místnosti řekněte, že živá zakázka teď končí 14. 12.
-> a existuje nové vysvětlení.
+> **Složka doplněna 2. 12. 2026:** přibylo *Vysvětlení ZD 4* z 27. 11. 2026
+> (`261027_Vysvetleni_ZD_4_signed.pdf`). Odpovídá na druhé kolo dotazů (metodika CWV,
+> součinnost, logování, rozsah migrace, rozsah přístupnosti) a potřetí posouvá lhůtu, na
+> **14. 12. 2026 10:00**. Matice, která končí u 27. 11., přehlédla nejnovější dokument.
 
 
 Cvičná zakázka je skutečná a veřejná: T.S.BOHEMIA a.s., *Technická modernizace a optimalizace
 webové aplikace tsbohemia.cz* ([NEN N006/26/V00032057](https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032057)).
 Jde o výběrové řízení podle pravidel OP TAK, výslovně **ne** podle ZZVZ, ale kvalifikaci
-přebírá ze ZZVZ. `sample-data/tender/` obsahuje všech deset dokumentů zveřejněných na NEN.
+přebírá ze ZZVZ. `sample-data/tender/` obsahuje všech jedenáct dokumentů zveřejněných na NEN
+do 2. 12. 2026.
 
 ## Proč je to dobré cvičení
 
@@ -58,10 +59,12 @@ Požadavky se v čase mění. Kdo čte jen zadávací dokumentaci, má několik 
 
 | Zadávací dokumentace říká | Pozdější dokumenty říkají |
 |---|---|
-| Lhůta 2. 11. 2026 | 20. 11. (vysvětlení 1), pak **27. 11. 2026 10:00** (vysvětlení 2), pak 14. 12. 2026 10:00 (změna z 27. 11., ve složce není) |
+| Lhůta 2. 11. 2026 | 20. 11. (vysvětlení 1), pak 27. 11. (vysvětlení 2), pak **14. 12. 2026 10:00** (vysvětlení 4) |
 | „alespoň 1 reference“ | **3 reference**, každá e-commerce, ≥ 4 mil. Kč bez DPH, posledních 5 let (vysvětlení 1, Ad 5) |
 | Smlouva a Odborná úroveň z 22. 9. | **Aktualizované** přílohy z 19. 10.: limit odpovědnosti 8 mil. Kč, rozdělení licencí |
-| Core Web Vitals „změřit před a po“ | Cílové hodnoty jsou **podmínkou akceptace** na datech CrUX, včetně skriptů třetích stran (vysvětlení 1, Ad 3) |
+| Core Web Vitals „změřit před a po“ | Cílové hodnoty jsou **podmínkou akceptace** na datech CrUX, včetně skriptů třetích stran (vysvětlení 1, Ad 3); měří se první celých 28 dní po nasazení, absolutní cíle až na konci Projektu 2 (vysvětlení 4, Ad 1) |
+| Migrovat „vybrané CMS stránky“ a „zbylé stránky, například …“ | **Všechny** CMS stránky a všech **25 page rout**, analýza rozsah zmenšit nesmí (vysvětlení 4, Ad 5) |
+| Logování přes Promtail, Loki, Grafana | Tento stack provozuje zadavatel; dodavatel dodá logování frontendu a specifikace (vysvětlení 4, Ad 4) |
 
 A některá pravidla jsou pro digitální agenturu neobvyklá: **listinné podání** v zalepené obálce
 s názvem zakázky a „NEOTEVÍRAT“, smlouva ve 3 vyhotoveních (2 volně vyjímatelná), ISO 9001

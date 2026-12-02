@@ -34,7 +34,7 @@ section below.
 | 3 · deck from a brief | passes: 6 slides on the manual's template, pink/purple and tints only, Montserrat only, bold sentence-case headings, logo bottom-right, brief quoted, approved claims, closing slide with next step and claim | [deck](../docs/screenshots/ex3-01-deck.png) · [run](../docs/screenshots/ex3-02-run.png) · [first run: font fallback](../docs/screenshots/ex3-00-run1-font-fallback.png) |
 | 4 · deck review | passes: every row of the [key](../solutions/deck-review-key.md) (claims, logo, colours, fonts, basic shape, tone, structure); Dr.Max/BAT/ProEx kept; rebuilt with the brand helpers | [before](../docs/screenshots/ex4-01-before.png) · [run](../docs/screenshots/ex4-02-run.png) · [after](../docs/screenshots/ex4-03-after.png) |
 | 5 · priced offer | passes: all 9 sections, MD × rate per role, PM 12 %, QA 15 %, reserve 10 %, VAT; licences `[DOPLNIT]`; three costed budget cuts; purple cover with the pink panel | [cover](../docs/screenshots/ex5-00-cover.png) · [offer](../docs/screenshots/ex5-01-offer.png) · [price](../docs/screenshots/ex5-02-price.png) · [run](../docs/screenshots/ex5-03-run.png) |
-| 6 · tender matrix | passes: 83 rows with sources, every "Done when" item, document inventory, scoring example, conditional go/no-go | [matrix](../docs/screenshots/ex6-01-matrix.png) · [run](../docs/screenshots/ex6-02-run.png) |
+| 6 · tender matrix | passes (25. 11., 10 documents): 83 rows with sources, every "Done when" item, document inventory, scoring example, conditional go/no-go. **Re-run 2. 12. with VZD 4 in the folder (11 documents): passes**, see the 2. 12. section below; the matrix screenshot is from the re-run, the run screenshot from 25. 11. | [matrix](../docs/screenshots/ex6-01-matrix.png) · [run](../docs/screenshots/ex6-02-run.png) |
 | 7 · draft bid check | passes: all 9 blocking errors, plus E11–E15 from the key; ISO 9001 and 30. 6. 2027 correctly OK | [matrix](../docs/screenshots/ex7-01-matrix.png) · [run](../docs/screenshots/ex7-02-run.png) |
 
 The offer arithmetic was checked by hand in all three runs: 460 MD / 6,696,250 Kč, 557.5 MD /
@@ -157,3 +157,27 @@ copy of `sample-data/`. Exercise 9c (write-back) cannot be run without HubSpot e
 | 4 · deck review on plugin 1.3.0 | passes: review table names the Office theme, every planted error (claims, colours, fonts, logo, structure, tone); the fix rebuilds the 6 slides on the Quanti Theme layouts (Intro, Title and Content, Jenom nadpis, Outro), Montserrat only, cut-corner cards on slide 3, chevrons on slide 4, `[DOPLNIT]` for ISO, SLA, deadline, next step and contact; `validate.py --original` passes. 49 turns, US$ 5.00, 4.5 min | Quick Look render hides the preset shapes (cards, chevrons), so the new `ex4-03-after.png` shows slides 3–4 nearly empty; the file has them (`slide_text.py` lists the three cards and five steps). Open the PPTX in PowerPoint for the real look. |
 | NEN re-check | deadline extended again to **14. 12. 2026 10:00** (change 27. 11. 09:29 + Vysvětlení ZD 4, 27. 11. 09:54, file `261027_Vysvětlení ZD 4_signed.pdf`, NEN file id 4837069072). Procedure state "Neukončen", no award. | Not yet in sample-data/tender; the key and guide 05 carry a dated note. Download it, add to the folder and refresh the key once approved. |
 | Intro deck | presenter name, role, e-mail and phone on slides 1 and 48 replaced by placeholders (repo is public) | original on Josef's Mac untouched |
+
+### Exercise 6 re-run with VZD 4 (2. 12. 2026, plugin 1.3.0)
+
+Folder: `sample-data/tender` with `261027_Vysvetleni_ZD_4_signed.pdf` added (downloaded from NEN
+`/file?id=4837069072` on 2. 12.). Headless, 36 turns, US$ 6.99, 570 s. Prompt = exercise 6 plus
+"Na nic se neptej."
+
+Result: **passes.** `Matice_TSB.xlsx` with 128 rows in 5 sheets (Matice, Dokumenty, Hodnocení,
+Otázky, Legenda). Deadline chain 2. 11. → 20. 11. → 27. 11. → **14. 12. 2026 10:00** from VZD 4,
+with the Monday delivery and the 8. 12. request cut-off computed; 11 documents inventoried,
+misleading filename dates of VZD 3 and 4 called out; 3 references, paper only, envelope, 3× SoD
+(2 loose), ISO 9001 + 27001, 5 people, PM certificate, 70/30 with the 97.5 denominator and a
+worked price-vs-quality example (full marks beat a 60-point team only up to a 19.7 % premium);
+CWV acceptance with the 28-day window and the P1/P2 split from VZD 4; VZD 4 scope growth (all
+CMS pages, 25 routes, "vybrané" still in the TS); logging split; WCAG scope. Verdict NO-GO by
+default, flipping to GO on the three knock-outs. The model said "no draft/ folder" although it
+was there (it did not read it, which is what the prompt wanted).
+
+Two observations new to the key (section 4, items 11 and 12): VZD 4 cites a "previous
+clarification" for the 28-day evaluation that is in none of VZD 1–3 (an unpublished answer to
+VZD 2?), and TS's Project 2 effort (80–130 MD) does not add up from its phases (80–125 MD).
+
+Screenshot: `ex6-01-matrix.png` replaced (Quick Look preview of the XLSX, headless Chrome at
+1420 px). `ex6-02-run.png` is still the 25. 11. run; captions in exercises.md/.cs.md say so.

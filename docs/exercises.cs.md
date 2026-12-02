@@ -222,7 +222,7 @@ vysvětli hodnocení a dej go/no-go pro Quanti.
 ```
 
 **Hotovo, když** matice a shrnutí obsahují:
-- aktuální lhůtu **27. 11. 2026 10:00** a jak se posouvala;
+- aktuální lhůtu **14. 12. 2026 10:00** a její tři posuny (20. 11., 27. 11., 14. 12.);
 - **3** reference ≥ 4 mil. Kč bez DPH (ne „1“ ze ZD);
 - **aktualizovanou** smlouvu a Odbornou úroveň (19. 10.) jako platné verze;
 - listinné podání, obálku s názvem zakázky + „NEOTEVÍRAT“, smlouvu 3× (2 vyjímatelné);
@@ -231,16 +231,16 @@ vysvětli hodnocení a dej go/no-go pro Quanti.
 - cíle CWV jako podmínku akceptace na datech CrUX;
 - u každého řádku zdroj (dokument + článek).
 
-Porovnejte se `solutions/tender-answer-key.md` (68 řádků): co Claude vynechal a co přidal,
+Porovnejte se `solutions/tender-answer-key.md` (71 řádků): co Claude vynechal a co přidal,
 co v dokumentech není?
 
-<details><summary>Snímky z posledního zkušebního běhu (2026-11-25)</summary>
+<details><summary>Jak vypadá dobrý výsledek</summary>
 
-*Matice požadavků*
+*Matice požadavků (běh 2. 12. 2026, s vysvětlením 4 ve složce)*
 
 ![Matice požadavků](screenshots/ex6-01-matrix.png)
 
-*Prompt a odpověď*
+*Prompt a odpověď (běh 25. 11. 2026, před vysvětlením 4, proto ještě uvádí 27. 11.)*
 
 ![Prompt a odpověď](screenshots/ex6-02-run.png)
 

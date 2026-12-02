@@ -224,7 +224,7 @@ vysvětli hodnocení a dej go/no-go pro Quanti.
 ```
 
 **Done when** the matrix and the summary contain:
-- the current deadline **27. 11. 2026 10:00** and how it moved;
+- the current deadline **14. 12. 2026 10:00** and its three moves (20. 11., 27. 11., 14. 12.);
 - **3** references ≥ 4 M Kč excl. VAT (not the ZD's "1");
 - the **updated** contract and Odborná úroveň (19. 10.) as the current versions;
 - paper submission, envelope with tender name + "NEOTEVÍRAT", contract 3× (2 removable);
@@ -233,16 +233,16 @@ vysvětli hodnocení a dej go/no-go pro Quanti.
 - CWV targets as an acceptance condition on CrUX data;
 - each row with a source (document + article).
 
-Compare with `solutions/tender-answer-key.md` (68 rows): what did Claude miss, what did it
+Compare with `solutions/tender-answer-key.md` (71 rows): what did Claude miss, what did it
 add that is not in the documents?
 
 <details><summary>What good looks like</summary>
 
-*Requirements matrix*
+*Requirements matrix (run of 2. 12. 2026 with clarification 4 in the folder)*
 
 ![Requirements matrix](screenshots/ex6-01-matrix.png)
 
-*Prompt and answer*
+*Prompt and answer (run of 25. 11. 2026, before clarification 4, so it still says 27. 11.)*
 
 ![Prompt and answer](screenshots/ex6-02-run.png)
 

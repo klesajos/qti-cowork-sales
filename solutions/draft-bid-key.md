@@ -6,7 +6,7 @@ A good check (exercise 7) finds all **blocking** rows and at least 3 of the othe
 
 | # | Draft says | Requirement | Severity |
 |---|---|---|---|
-| E1 | Deadline 2. 11. 2026 10:00 | Now 27. 11. 2026 10:00 (VZD 1 → 20. 11., VZD 2 → 27. 11.), R01 | Blocking (planning) |
+| E1 | Deadline 2. 11. 2026 10:00 | Now 14. 12. 2026 10:00 (VZD 1 → 20. 11., VZD 2 → 27. 11., VZD 4 → 14. 12.), R01 | Blocking (planning) |
 | E2 | Submit electronically via NEN, copy by e-mail | Paper only, delivered to Sladovní 103/3, Olomouc; VZD 1 Ad 11, R02–R03 | Blocking |
 | E3 | Envelope marked only "NEOTEVÍRAT" | Tender name **and** "NEOTEVÍRAT", R04 | Fix |
 | E4 | Price 4 850 000 in the form, budget sums to 4 580 000 | Lower price prevails if they differ (ZD čl. 5): the bid is evaluated and contracted at 4 580 000 | Blocking (270 000 Kč) |
