@@ -41,6 +41,11 @@
 
 ## Pozadí
 
+> **Aktualizace 2. 12. 2026:** NEN ukazuje další prodloužení na **14. 12. 2026 10:00** (změna
+> a *Vysvětlení ZD 4*, obojí zveřejněno 27. 11. 2026). Složka workshopu má dokumenty do 20. 11.,
+> matice z ní tedy správně říká 27. 11.; v místnosti řekněte, že živá zakázka teď končí 14. 12.
+> a existuje nové vysvětlení.
+
 
 Cvičná zakázka je skutečná a veřejná: T.S.BOHEMIA a.s., *Technická modernizace a optimalizace
 webové aplikace tsbohemia.cz* ([NEN N006/26/V00032057](https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032057)).
@@ -53,7 +58,7 @@ Požadavky se v čase mění. Kdo čte jen zadávací dokumentaci, má několik 
 
 | Zadávací dokumentace říká | Pozdější dokumenty říkají |
 |---|---|
-| Lhůta 2. 11. 2026 | 20. 11. (vysvětlení 1), pak **27. 11. 2026 10:00** (vysvětlení 2) |
+| Lhůta 2. 11. 2026 | 20. 11. (vysvětlení 1), pak **27. 11. 2026 10:00** (vysvětlení 2), pak 14. 12. 2026 10:00 (změna z 27. 11., ve složce není) |
 | „alespoň 1 reference“ | **3 reference**, každá e-commerce, ≥ 4 mil. Kč bez DPH, posledních 5 let (vysvětlení 1, Ad 5) |
 | Smlouva a Odborná úroveň z 22. 9. | **Aktualizované** přílohy z 19. 10.: limit odpovědnosti 8 mil. Kč, rozdělení licencí |
 | Core Web Vitals „změřit před a po“ | Cílové hodnoty jsou **podmínkou akceptace** na datech CrUX, včetně skriptů třetích stran (vysvětlení 1, Ad 3) |

@@ -14,7 +14,7 @@ references, offices. Use it two ways:
 
 | Slide | Layout | Content |
 |---|---|---|
-| 1 | Intro | Václav Martin, MBA / Představení Quanti |
+| 1 | Intro | Jméno Příjmení / Představení Quanti |
 | 2 | Blank white |  |
 | 3 | Title only | Jsme česká technologická firma založená v roce 2010 v inkubátoru ČVUT. Poskytujeme komplexní služby v oblasti vývoje sof |
 | 4 | Title only | Se sesterskou společností Vrgineers Inc. vyvíjíme nejpokročilejší systémy pro výcvik pilotů v mixované realitě. / Vyvíjí |
@@ -61,6 +61,6 @@ references, offices. Use it two ways:
 | 45 | Chapter | Kontakt |
 | 46 | Title and Content | Pobočky / Praha / Thákurova 531/4 / 160 00 Praha 6 - Dejvice / Brno / Nové sady 988/2 / 602 00 Brno-střed / Hradec Králo |
 | 47 | Title only | „Věřím, že skvěle fungující software zlepšuje lidem život a pomáhá firmám i jednotlivcům naplňovat jejich cíle.” / Ing.  |
-| 48 | Chapter | Václav Martin, MBA / Chief Sales Officer / vaclav.martin@quanti.cz / +420 608 661 387 |
+| 48 | Chapter | Jméno Příjmení / Pozice / jmeno.prijmeni@quanti.cz / +420 000 000 000 |
 
-Slide 1 and 48 carry the presenter's name and contact: replace them with the salesperson's own.
+Slides 1 and 48 carry placeholders for the presenter's name and contact: replace them with the salesperson's own.

@@ -42,6 +42,11 @@
 
 ## Background
 
+> **Update 2. 12. 2026:** NEN shows a further extension to **14. 12. 2026 10:00** (change and
+> *Vysvětlení ZD 4*, both published 27. 11. 2026). The workshop folder holds the documents up to
+> 20. 11., so the matrix built from it correctly says 27. 11.; say in the room that the live
+> tender now ends 14. 12. and that a new clarification exists.
+
 
 The exercise tender is real and public: T.S.BOHEMIA a.s., *Technická modernizace a optimalizace
 webové aplikace tsbohemia.cz* ([NEN N006/26/V00032057](https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032057)).
@@ -55,7 +60,7 @@ things wrong:
 
 | Main document says | Later documents say |
 |---|---|
-| Deadline 2. 11. 2026 | 20. 11. (clarification 1), then **27. 11. 2026 10:00** (clarification 2) |
+| Deadline 2. 11. 2026 | 20. 11. (clarification 1), then **27. 11. 2026 10:00** (clarification 2), then 14. 12. 2026 10:00 (change of 27. 11., not in the folder) |
 | "at least 1 reference" | **3 references**, each e-commerce, ≥ 4 M Kč excl. VAT, last 5 years (clarification 1, Ad 5) |
 | Contract and team annex of 22. 9. | **Updated** annexes of 19. 10.: liability cap 8 M Kč, licence split |
 | Core Web Vitals "measure before and after" | Targets are an **acceptance condition** on CrUX field data, third parties included (clarification 1, Ad 3) |
